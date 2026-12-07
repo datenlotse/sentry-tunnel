@@ -19,7 +19,7 @@ env:
 
 jobs:
   image:
-    runs-on: [self-hosted, linux]
+    runs-on: ubuntu-latest  # public repo: Org-Runner-Gruppe lässt keine public repos zu
     steps:
       - uses: actions/checkout@v5
 
