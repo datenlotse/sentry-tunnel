@@ -5,8 +5,7 @@
 ```
 docker build --tag sentry_tunnel:latest . # Build docker image
 #docker image ls | grep sentry # Find image ID
-#docker tag <ID> sigalen/sentry_tunnel:latest # Create image tag (in case of build fail)
-docker push sigalen/sentry_tunnel:latest
+# Images are built and pushed by CI (.github/workflows/docker-publish.yml) to ghcr.io/datenlotse/sentry-tunnel
 ```
 
 ## Building for a different architecture

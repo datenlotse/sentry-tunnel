@@ -1,6 +1,6 @@
-[![tests](https://github.com/gbip/sentry_tunnel/actions/workflows/build_test.yml/badge.svg)](https://github.com/gbip/sentry_tunnel/actions/workflows/build_test.yml)
-![Image Size](https://img.shields.io/docker/image-size/sigalen/sentry_tunnel)
-![Docker Pulls](https://img.shields.io/docker/pulls/sigalen/sentry_tunnel)
+[![tests](https://github.com/datenlotse/sentry-tunnel/actions/workflows/build_test.yml/badge.svg)](https://github.com/datenlotse/sentry-tunnel/actions/workflows/build_test.yml)
+
+> THDS-Fork von [gbip/sentry_tunnel](https://github.com/gbip/sentry_tunnel) (vormals `Flusinerd/sentry_tunnel`), u. a. mit Session-Replay-Unterstützung.
 
 # Sentry Tunnel
 
@@ -26,17 +26,17 @@ This proxy looks for the following environnement variables :
 
 ## Running with docker
 
-The docker image [lives here](https://hub.docker.com/repository/docker/sigalen/sentry_tunnel).
+The docker image lives at `ghcr.io/datenlotse/sentry-tunnel` and is built by `.github/workflows/docker-publish.yml` on every push to `main`.
 
 An example docker-compose file is provided. Otherwise : 
 
 ```
-docker run --rm -e 'TUNNEL_REMOTE_HOST=https://sentry.example.com' -e 'TUNNEL_PROJECT_IDS=1,5' sigalen/sentry_tunnel
+docker run --rm -e 'TUNNEL_REMOTE_HOST=https://sentry.example.com' -e 'TUNNEL_PROJECT_IDS=1,5' ghcr.io/datenlotse/sentry-tunnel
 ```
 ## Running without docker
 
 ```
-git clone https://github.com/gbip/sentry_tunnel # Clone the project
+git clone https://github.com/datenlotse/sentry-tunnel # Clone the project
 cd sentry_tunnel 
 cargo run --release # Build & run
 ```
